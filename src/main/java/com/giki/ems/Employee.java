@@ -46,8 +46,7 @@ public class Employee {
      * - 15% for monthly salary Rs. 100,000 or more
      */
     public double calculateBonus() {
-        // Intentional bug for Lab 11 CI failure demonstration
-        double rate = (monthlySalary < BONUS_THRESHOLD) ? 0.05 : HIGHER_BONUS_RATE;
+        double rate = (monthlySalary < BONUS_THRESHOLD) ? LOWER_BONUS_RATE : HIGHER_BONUS_RATE;
         return monthlySalary * rate;
     }
 }
